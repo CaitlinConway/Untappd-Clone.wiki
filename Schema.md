@@ -17,4 +17,7 @@
 | name | string | not null |
 | brewery | string | not null |
 | rating | numeric(2, 1) | not null |
-| description | string | |
+| description | text | optional |
+| userId | integer | not null, foreign key |
+
+- userId references User table
