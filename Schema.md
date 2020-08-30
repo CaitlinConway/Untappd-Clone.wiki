@@ -9,7 +9,7 @@
 | createdAt | date | not null | 
 | updatedAt | date | not null |
 
-#Drinks
+# Drinks
 
 | column name | data type | details |
 | ----------- | ----- | -------- |
