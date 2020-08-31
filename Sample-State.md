@@ -17,7 +17,7 @@
              rating:  4,
              comments: "A refreshing cream ale!"
           },
-          1: {
+          2: {
              id: 2,
              name: "Moon Man",
              brewery: "New Glarus",
