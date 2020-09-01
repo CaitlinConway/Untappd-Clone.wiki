@@ -25,7 +25,7 @@
 ### Beers
 - GET api/beers
    - returns all beers
-- GET api/:beerId
+- GET api/beers/:beerId
    - returns beer based on wildcard ID
 
 ### Breweries 
