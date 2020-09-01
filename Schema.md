@@ -16,11 +16,7 @@
 | id | integer | not null, primary key |
 | name | string | not null |
 | breweryId | integer | not null, foreign key |
-| rating | numeric(2, 1) | not null |
-| description | text | optional |
-| userId | integer | not null, foreign key |
 
-- userId references User table
 - breweryId references Breweries table
 
 # Breweries
@@ -29,3 +25,16 @@
 | ----------- | ----- | -------- |
 | id | integer | not null, primary key |
 | name | string | not null |
+
+# Reviews
+
+| column name | data type | details |
+| ----------- | ----- | -------- |
+| id | integer | not null, primary key |
+| beerId | integer| not null, foreign key |
+| userId | integer | not null, foreign key |
+| rating | numeric(2, 1) | not null |
+| comments | text | optional |
+
+- userId references User table
+- breweryId references Breweries table
