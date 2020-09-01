@@ -36,5 +36,5 @@
 | rating | numeric(2, 1) | not null |
 | comments | text | optional |
 
-- userId references User table
-- breweryId references Breweries table
+- userId references Users table
+- beerId references Beers table
