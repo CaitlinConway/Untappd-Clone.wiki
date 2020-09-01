@@ -10,9 +10,11 @@
 
 ### drinks
 - GET api/drinks
-  - returns all drink logs
+  - returns all drinks
+- GET api/drinks/user/:userId
+  - returns drink log for a user based on wildcard ID
 - GET api/drinks/:drinkId
-  - returns drink log based on wildcard ID
+  - returns drink log for a user based on wildcard ID
 - PATCH api/drinks/:drinkId
   - edits a drink log
 - DELETE api/drinks/:drinkId
