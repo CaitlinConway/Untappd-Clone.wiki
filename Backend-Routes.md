@@ -8,14 +8,16 @@
 - Post api/users
   - Sign-up for an account
 
-### drinks
-- GET api/drinks
-  - returns all drinks
-- GET api/drinks/user/:userId
+### Reviews
+- GET api/reviews
+  - returns all reviews
+- GET api/reviews/user/:userId
   - returns drink log for a user based on wildcard ID
-- GET api/drinks/:drinkId
+- GET api/reviews/beer/:beerId
   - returns drink log for a user based on wildcard ID
-- PATCH api/drinks/:drinkId
+- POST api/reviews
+  - creates new drink review
+- PATCH api/reviews/:reviewId
   - edits a drink log
-- DELETE api/drinks/:drinkId
+- DELETE api/reviews/:reviewId
   - deletes a drink log
