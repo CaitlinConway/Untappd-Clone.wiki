@@ -18,14 +18,13 @@
 - POST api/reviews
 
 ### Beers
-- Get api/beers
+- GET api/beers
    - returns all beers
+- GET api/:beerId
+   - returns beer based on wildcard ID
 
 ### Breweries 
-- Get api/breweries
+- GET api/breweries
   - returns all breweries
-  - creates new drink review
-- PATCH api/reviews/:reviewId
-  - edits a drink log
-- DELETE api/reviews/:reviewId
-  - deletes a drink log
+- GET api/breweries/:breweryId
+  - returns brewery based on wildcard ID
