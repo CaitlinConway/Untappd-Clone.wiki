@@ -16,5 +16,3 @@ The following routes will render in our App between NavBar and Footer:
   - Login Form
 - /signup
   - Signup Form
-- /:userId
-  - User Feed
