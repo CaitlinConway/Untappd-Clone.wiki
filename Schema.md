@@ -15,9 +15,6 @@
 | ----------- | ----- | -------- |
 | id | integer | not null, primary key |
 | name | string | not null, unique |
-| breweryId | integer | not null, foreign key |
-
-- breweryId references Breweries table
 
 # Breweries
 
@@ -32,9 +29,11 @@
 | ----------- | ----- | -------- |
 | id | integer | not null, primary key |
 | beerId | integer| not null, foreign key |
+| breweryId | integer | not null, foreign key |
 | userId | integer | not null, foreign key |
 | rating | numeric(2, 1) | not null |
 | comments | text | optional |
 
 - userId references Users table
 - beerId references Beers table
+- breweryId references Breweries table
