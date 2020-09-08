@@ -11,13 +11,9 @@
 ### Reviews
 - GET api/reviews
   - returns all reviews
-- GET api/reviews/user/:userId
-  - returns drink log for a user based on wildcard ID
-- GET api/reviews/beer/:beerId
-  - returns drink log for a beer based on wildcard ID
 - POST api/reviews
   - creates a review
-- PATCH api/reviews/:reviewId
+- PUT api/reviews/:reviewId
   - edits a review based on wildcard ID
 - DELETE api/reviews/:reviewId
   - deletes a review based on wildcard ID
