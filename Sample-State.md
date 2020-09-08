@@ -8,20 +8,38 @@
              userName: "DemoUser"
              }
           ```
-      - drinks: {
+      - reviews: {
           ```
           1: {
              id: 1,
-             name: "Spotted Cow",
-             brewery: "New Glarus",
+             beerId: 1,
+             breweryId: 1,
              rating:  4,
              comments: "A refreshing cream ale!"
           },
           2: {
              id: 2,
-             name: "Moon Man",
-             brewery: "New Glarus",
+             beerId: 2,
+             breweryId: 1,
              rating:  5,
              comments: "Great summer IPA!"
           }
+          ```
+      - Breweries: {
+          ```
+          1: {
+             id: 1,
+             name: "New Glarus",
+             }
+          ```
+      - Beers: {
+          ```
+          1: {
+             id: 1,
+             name: "Spotted Cow",
+             }
+          2: {
+             id: 2,
+             name: "Bud Light",
+             }
           ```
